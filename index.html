@@ -1,0 +1,210 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LS Promoções Bot | Automação de Ofertas</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ font-family:Arial,sans-serif;
+ background:#0b1120;
+ color:#e2e8f0;
+ line-height:1.7;
+}
+header{
+ padding:80px 20px;
+ text-align:center;
+ background:linear-gradient(135deg,#172554,#0f766e);
+}
+h1{font-size:clamp(32px,6vw,48px);margin:12px 0}
+h2{color:#5eead4}
+p{color:#cbd5e1}
+.container{max-width:1050px;margin:auto;padding:35px 20px}
+.cards{
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+ gap:20px;
+}
+.card{
+ background:#172033;
+ border:1px solid #334155;
+ border-radius:14px;
+ padding:24px;
+}
+.tag{
+ display:inline-block;
+ background:#134e4a;
+ color:#99f6e4;
+ border-radius:20px;
+ padding:6px 15px;
+ font-size:13px;
+}
+.pending{color:#fbbf24}
+.success{color:#4ade80}
+section{margin-bottom:45px}
+footer{
+ text-align:center;
+ padding:30px;
+ border-top:1px solid #334155;
+ font-size:14px;
+}
+</style>
+</head>
+<body>
+
+<header>
+<span class="tag">PROJETO EM DESENVOLVIMENTO</span>
+<h1>LS Promoções Bot</h1>
+<p>Automação inteligente de ofertas e marketing de afiliados.</p>
+<p>Tecnologia para identificar, organizar e divulgar oportunidades de compra.</p>
+</header>
+
+<main class="container">
+
+<section>
+<h2>Sobre o aplicativo</h2>
+<p>
+O LS Promoções Bot é um projeto independente de uso próprio,
+desenvolvido para automatizar a identificação, organização
+e validação de ofertas de marketplaces, com foco no
+programa de afiliados do Mercado Livre.
+</p>
+</section>
+
+<section>
+<h2>Funcionalidades</h2>
+<div class="cards">
+
+<div class="card">
+<h3>Monitoramento de ofertas</h3>
+<p>Captura de links promocionais de fontes autorizadas.</p>
+<span class="success">Implementado em protótipo</span>
+</div>
+
+<div class="card">
+<h3>Consulta de produtos</h3>
+<p>Consulta de preços, imagens, descrições e disponibilidade
+por meio de integrações autorizadas.</p>
+<span class="pending">Em desenvolvimento</span>
+</div>
+
+<div class="card">
+<h3>Links de afiliados</h3>
+<p>Organização de links próprios e futura automação,
+quando disponibilizada e autorizada pela plataforma.</p>
+<span class="pending">Em desenvolvimento</span>
+</div>
+
+<div class="card">
+<h3>Divulgação de promoções</h3>
+<p>Publicação de ofertas validadas em canais próprios
+do Telegram e WhatsApp.</p>
+<span class="pending">Em desenvolvimento</span>
+</div>
+
+<div class="card">
+<h3>Banco de dados</h3>
+<p>Armazenamento de links e controle de duplicidades
+utilizando SQLite.</p>
+<span class="success">Implementado em protótipo</span>
+</div>
+
+<div class="card">
+<h3>Segurança</h3>
+<p>Integração planejada com autenticação OAuth 2.0
+e proteção de credenciais.</p>
+<span class="pending">Em desenvolvimento</span>
+</div>
+
+</div>
+</section>
+
+<section>
+<h2>Fluxo de funcionamento</h2>
+<div class="card">
+<ol>
+<li>Captura de ofertas de fontes autorizadas.</li>
+<li>Identificação do produto.</li>
+<li>Consulta e validação de informações.</li>
+<li>Obtenção de link de afiliado autorizado.</li>
+<li>Verificação de preços e cupons.</li>
+<li>Divulgação em canais próprios.</li>
+</ol>
+</div>
+</section>
+
+<section>
+<h2>Integração com o Mercado Livre</h2>
+<div class="card">
+<p>
+O projeto solicita acesso à API oficial do Mercado Livre
+para consulta de informações de produtos, conforme as
+permissões concedidas.
+</p>
+<p>
+O aplicativo não realizará alterações em anúncios,
+preços, estoques ou pedidos de vendedores.
+Não permitirá a conexão de contas de terceiros.
+</p>
+</div>
+</section>
+
+<section>
+<h2>Tecnologias utilizadas</h2>
+<div class="cards">
+<div class="card">Python</div>
+<div class="card">SQLite</div>
+<div class="card">Telegram</div>
+<div class="card">OAuth 2.0 (planejado)</div>
+</div>
+</section>
+
+<section id="privacidade">
+<h2>Privacidade e segurança</h2>
+<div class="card">
+<p>
+O aplicativo é destinado exclusivamente ao uso de seu
+operador. Não oferece cadastro público de usuários
+nem conexão de contas de terceiros.
+</p>
+<p>
+O protótipo armazena links de ofertas, identificação
+das fontes e registros de conversão.
+Credenciais e tokens devem permanecer em ambiente
+privado e não serão publicados neste site.
+</p>
+<p>
+As integrações futuras deverão respeitar as permissões
+concedidas, os termos de uso das plataformas e a
+legislação aplicável de proteção de dados.
+</p>
+</div>
+</section>
+
+<section>
+<h2>Transparência</h2>
+<p>
+O LS Promoções Bot é um projeto independente,
+sem vínculo institucional com o Mercado Livre.
+A divulgação de ofertas poderá conter links de afiliados,
+pelos quais o operador poderá receber comissões.
+</p>
+<p>
+Esta página apresenta o projeto e seu estágio atual
+de desenvolvimento. Não constitui uma demonstração
+operacional de todas as funcionalidades planejadas.
+</p>
+</section>
+
+</main>
+
+<footer>
+LS Promoções Bot &copy; 2026<br>
+Projeto independente de automação de ofertas.
+</footer>
+
+</body>
+</html>
